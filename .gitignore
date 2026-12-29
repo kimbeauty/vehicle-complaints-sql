@@ -1,0 +1,6 @@
+# Source data is too large for GitHub, see README
+*.txt
+!requirements.txt
+*.zip
+.DS_Store
+__pycache__/
